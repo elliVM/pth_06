@@ -116,7 +116,7 @@ public final class EpochMigrationRowConverter implements RowConverter {
         }
         this.rowWriter = new UnsafeRowWriter(11);
         this.s3client = s3client;
-            LOGGER.debug("S3 client initialized");
+        LOGGER.debug("S3 client initialized");
         this.readAttempted = false;
         this.isSyslogFormat = false;
         this.rfc5424Frame = new RFC5424Frame(true);
