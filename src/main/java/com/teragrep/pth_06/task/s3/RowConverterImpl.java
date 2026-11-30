@@ -139,9 +139,7 @@ public final class RowConverterImpl implements RowConverter {
 
         this.skipNonRFC5424Files = skipNonRFC5424Files;
 
-        if (LOGGER.isDebugEnabled()) {
-            LOGGER.info("Initialized s3client:" + s3client);
-        }
+        LOGGER.debug("S3 client initialized");
 
         // initial status
         this.currentOffset = 0L;
