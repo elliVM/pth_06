@@ -118,10 +118,7 @@ public class ArchiveMicroBatchInputPartition implements InputPartition {
 
     @Override
     public String toString() {
-        return "ArchiveMicroBatchInputPartition{" + "S3endPoint='" + S3endPoint + '\'' + ", S3identity='" + S3identity
-                + '\'' + ", S3credential='" + S3credential + '\'' + ", taskObjectList=" + taskObjectList
-                + ", TeragrepAuditQuery='" + TeragrepAuditQuery + '\'' + ", TeragrepAuditReason='" + TeragrepAuditReason
-                + '\'' + ", TeragrepAuditUser='" + TeragrepAuditUser + '\'' + ", TeragrepAuditPluginClassName='"
-                + TeragrepAuditPluginClassName + '\'' + '}';
+        return "ArchiveMicroBatchInputPartition{" + "taskObjectCount=" + taskObjectList.size()
+                + ", skipNonRFC5424Files=" + skipNonRFC5424Files + ", epochMigrationMode" + epochMigrationMode + "}";
     }
 }
